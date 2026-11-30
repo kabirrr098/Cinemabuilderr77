@@ -29,7 +29,7 @@ jobs:
     timeout-minutes: 40
     steps:
       - name: Require the CinemaOS release branch
-        run: test "$GITHUB_REF" = "refs/heads/cinemaos"
+        run: test "$GITHUB_REF" = "refs/heads/master"
 
       - uses: actions/checkout@v4
 
